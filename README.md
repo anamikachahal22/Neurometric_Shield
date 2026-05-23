@@ -98,7 +98,7 @@ anomaly_detection/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Yashika-28/anomaly_detection.git
+git clone https://github.com/anamikachahal22/neurometric_shield.git
 cd anomaly_detection
 ```
 
@@ -153,14 +153,14 @@ python model_train.py
 
 ## 📄 License
 
-This project is open source and available under the [Apache 2.0 License](https://github.com/Yashika-28/anomaly_detection/blob/main/LICENSE).
+This project is open source and available under the [Apache 2.0 License](https://github.com/anamikachahal22/neurometric_shield/blob/main/LICENSE).
 
 ---
 
 <div align="center">
 
 
-[![GitHub](https://img.shields.io/badge/GitHub-Yashika--28-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yashika-28/anomaly_detection)
+[![GitHub](https://img.shields.io/badge/GitHub-anamikachahal22-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anamikachahal22/neurometric_shield)
 [![Live](https://img.shields.io/badge/🌐_Visit-neurometric--shield.vercel.app-0ea5e9?style=for-the-badge)](https://neurometric-shield.vercel.app/)
 
 </div>
